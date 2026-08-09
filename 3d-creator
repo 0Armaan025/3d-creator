@@ -1,0 +1,59 @@
+#!/usr/bin/env bash
+
+set -e
+
+PROJECT_NAME="$1"
+
+DATA_DIR="$HOME/.local/share/3d-creator"
+TEMPLATE="$DATA_DIR/templates/basic"
+
+# ============================================================
+# Arguments
+# ============================================================
+
+if [ -z "$PROJECT_NAME" ]; then
+  echo "Usage: 3d-creator <project-name>"
+  exit 1
+fi
+
+# ============================================================
+# Check destination
+# ============================================================
+
+if [ -e "$PROJECT_NAME" ]; then
+  echo "Error: '$PROJECT_NAME' already exists."
+  exit 1
+fi
+
+# ============================================================
+# Check template
+# ============================================================
+
+if [ ! -d "$TEMPLATE" ]; then
+  echo "Error: 3D Creator template not found:"
+  echo
+  echo "  $TEMPLATE"
+  echo
+  echo "Try reinstalling 3D Creator."
+  exit 1
+fi
+
+# ============================================================
+# Create project
+# ============================================================
+
+echo
+echo "Creating 3D project '$PROJECT_NAME'..."
+echo
+
+cp -r "$TEMPLATE" "$PROJECT_NAME"
+
+echo
+echo "Project created successfully!"
+echo
+echo "Next:"
+echo
+echo "  cd $PROJECT_NAME"
+echo "  make"
+echo "  make run"
+echo
