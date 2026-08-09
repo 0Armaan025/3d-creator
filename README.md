@@ -12,7 +12,9 @@ Spin up a working, rotating 3D cube in one command — then start building your 
 
 ## What is this?
 
-`3d-creator` is a command-line tool that scaffolds a minimal, ready-to-build **C++ 3D game project** using **SDL2** for windowing/input and **OpenGL 3.3 Core** for rendering. Run one command, `cd` into the folder it creates, and you already have a rotating 3D cube on screen — real code you can read, edit, and build on, not a black-box engine.
+`3d-creator` is a command-line tool that scaffolds a minimal, ready-to-build **C++ 3D game project** using **SDL2** for windowing/input and **OpenGL 3.3 Core** for rendering. Run one command, `cd` into the folder it creates, and you already have a rotating 3D cube on screen — real code you can read, edit, and build on, not a black-box engine. Basically, it gives you a boilerplate code to setup opengl with sdl2, coz doing it manually is really brain-wrecking if that's a word.
+
+and doing this was a pain, so the website will be handled by claude ;-;
 
 ```bash
 3d-creator my-game
