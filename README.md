@@ -16,6 +16,8 @@ Spin up a working, rotating 3D cube in one command — then start building your 
 
 and doing this was a pain, so the website will be handled by claude ;-;
 
+https://3d-creator-site.vercel.app
+
 ```bash
 3d-creator my-game
 cd my-game
@@ -249,6 +251,6 @@ MIT — see [`LICENSE`](LICENSE) for details.
 
 <div align="center">
 
-Made by [**0Armaan025**](https://github.com/0Armaan025)
+Made by [**0Armaan025**](https://github.com/0Armaan025) & Website by Claude :D
 
 </div>
